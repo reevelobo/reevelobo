@@ -66,7 +66,7 @@ Team chat, document sharing and video meetings with an AI assistant in every con
 Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy. A 100-level journey with bosses and daily quests, 12 typing games, and an analytics dashboard with per-key heatmaps and error patterns. Zero dependencies: a vanilla JavaScript front end and a small Python standard-library server, with progress stored locally in SQLite.
 
 <p align="center">
-  <img src="https://github.com/reevelobo/blindtype/raw/main/docs/hero.png" alt="Blindtype dashboard showing level progress, typing stats and analytics." width="80%">
+  <img src="https://github.com/reevelobo/blindtype/raw/main/docs/hero.png" alt="Blindtype dashboard showing level progress, typing stats and analytics." width="100%">
 </p>
 
 **Source:** [github.com/reevelobo/blindtype](https://github.com/reevelobo/blindtype)
@@ -77,7 +77,7 @@ Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy.
 A three.js rebuild of an award-style studio website, built to showcase UI/UX and motion design: scroll-driven 3D rooms, a DOM-to-WebGL project list with category filtering, page-wipe transitions and an explorable image world. Served by an ASP.NET (.NET 10) host with PostgreSQL, and containerised. The GIF shows the projects list scrolling and filtering.
 
 <p align="center">
-  <img src="https://github.com/reevelobo/unseenstudio/raw/main/docs/media/projects-scroll.gif" alt="Unseen Studio projects page: a WebGL project list scrolling and filtering by category." width="80%">
+  <img src="https://github.com/reevelobo/unseenstudio/raw/main/docs/media/projects-scroll.gif" alt="Unseen Studio projects page: a WebGL project list scrolling and filtering by category." width="100%">
 </p>
 
 **Source:** [github.com/reevelobo/unseenstudio](https://github.com/reevelobo/unseenstudio)
