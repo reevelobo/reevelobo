@@ -101,17 +101,21 @@ Teams request infrastructure and scaffold new application services from a catalo
 </p>
 
 ### 5. Automated Compliance and Remediation for Cloud Infrastructure
-CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
+CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages, stored and managed in Azure Storage Accounts, with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
 
 <img src="assets/compliance-loop.svg" alt="Loop: CIS benchmarks to class-based DSC to Guest Configuration and Azure Policy, then audit and remediate in a closed loop with a full audit trail." width="100%">
 
 <p>
-  <img align="right" src="assets/tech/azure-policy.svg" alt="Azure Policy">
   <img align="right" src="assets/tech/guest-configuration.svg" alt="Guest Configuration">
   <img align="right" src="assets/tech/powershell-dsc.svg" alt="PowerShell DSC">
   <img align="right" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img align="right" src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
   <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
+</p>
+
+<p align="right">
+  <img src="assets/tech/azure-policy.svg" alt="Azure Policy">
+  <img src="assets/tech/storage-accounts.svg" alt="Storage Accounts">
 </p>
 
 ### 6. Tag-Driven Monitoring for Hybrid Compute
@@ -123,6 +127,12 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
   <img align="right" src="assets/tech/logic-apps.svg" alt="Logic Apps">
   <img align="right" src="assets/tech/azure-monitor.svg" alt="Azure Monitor">
   <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
+</p>
+
+<p align="right">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="assets/tech/powershell.svg" alt="PowerShell">
 </p>
 
 ## 🏅 Certifications
