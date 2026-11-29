@@ -56,13 +56,16 @@ A three.js rebuild of an award-style studio website, built to showcase UI/UX and
 </p>
 
 <p>
-  <img align="right" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img align="right" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img align="right" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
   <img align="right" src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL">
   <img align="right" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
   <img align="right" src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
   <a href="https://github.com/reevelobo/unseenstudio"><img src="https://img.shields.io/badge/Source-reevelobo%2Funseenstudio-181717?style=flat-square&logo=github&logoColor=white" alt="Source code: github.com/reevelobo/unseenstudio"></a>
+</p>
+
+<p align="right">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
 ### 3. Vaitor: AI-Native Collaboration Platform *(in progress)*
