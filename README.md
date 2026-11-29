@@ -34,35 +34,7 @@
 
 ## 🚀 Featured projects
 
-### 1. Self-Service Internal Developer Platform
-Teams request infrastructure and scaffold new application services from a catalog form, with no engineering ticket. Every request runs through GitHub Actions workflows that provision AKS clusters and generate the service, with complete infrastructure traceability from request to resource.
-
-<img src="assets/idp-flow.svg" alt="Flow: catalog request, GitHub Actions workflows, then provision AKS clusters and scaffold application services. 60% faster provisioning." width="100%">
-
-`Azure` `AKS` `GitHub Actions` `ServiceNow`
-
-### 2. Automated Compliance and Remediation for Cloud Infrastructure
-CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
-
-<img src="assets/compliance-loop.svg" alt="Loop: CIS benchmarks to class-based DSC to Guest Configuration and Azure Policy, then audit and remediate in a closed loop with a full audit trail." width="100%">
-
-`Terraform` `GitHub Actions` `PowerShell DSC` `Guest Configuration` `Azure Policy`
-
-### 3. Tag-Driven Monitoring for Hybrid Compute
-Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: 75% less manual configuration time.**
-
-`Azure Monitor` `Logic Apps` `Function Apps` `Automation Runbooks`
-
-### 4. Vaitor: AI-Native Collaboration Platform *(in progress)*
-Team chat, document sharing and video meetings with an AI assistant in every conversation. Claude powers reply suggestions, summaries and long-term memory through an AI gateway, with Entra ID SSO, per-user usage limits and consent controls.
-
-<img src="assets/vaitor-architecture.svg" alt="Vaitor platform architecture on Azure: a React 19 browser app with Entra ID single sign-on; a web app, .NET 10 API and SignalR hub on App Service in a VNet; an AI gateway calling Claude, with Voyage embeddings and Langfuse tracing; Azure SQL, a vector database, Key Vault and Blob Storage; Function Apps, Azure Maps, Communication Services and Outlook calendar; Application Insights, Log Analytics and 12 alert rules; GitHub Actions and Terraform delivery. Mapped to the five Azure Well-Architected pillars." width="100%">
-
-**Source:** [github.com/vaitor-prod/app-services](https://github.com/vaitor-prod/app-services) *(private repository, access on request)*
-
-`React` `.NET` `GraphQL` `SignalR` `Azure` `Terraform` `Claude`
-
-### 5. Blindtype: Gamified Touch-Typing Trainer
+### 1. Blindtype: Gamified Touch-Typing Trainer
 Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy. A 100-level journey with bosses and daily quests, 12 typing games, and an analytics dashboard with per-key heatmaps and error patterns. Zero dependencies: a vanilla JavaScript front end and a small Python standard-library server, with progress stored locally in SQLite.
 
 <p align="center">
@@ -76,7 +48,7 @@ Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy.
   <a href="https://github.com/reevelobo/blindtype"><img src="https://img.shields.io/badge/Source-reevelobo%2Fblindtype-181717?style=flat-square&logo=github&logoColor=white" alt="Source code: github.com/reevelobo/blindtype"></a>
 </p>
 
-### 6. Unseen Studio: Immersive 3D Web Experience *(UI/UX showcase)*
+### 2. Unseen Studio: Immersive 3D Web Experience *(UI/UX showcase)*
 A three.js rebuild of an award-style studio website, built to showcase UI/UX and motion design: scroll-driven 3D rooms, a DOM-to-WebGL project list with category filtering, page-wipe transitions and an explorable image world. Served by an ASP.NET (.NET 10) host with PostgreSQL, and containerised. The GIF shows the projects list scrolling and filtering.
 
 <p align="center">
@@ -91,6 +63,60 @@ A three.js rebuild of an award-style studio website, built to showcase UI/UX and
   <img align="right" src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
   <img align="right" src="https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="three.js">
   <a href="https://github.com/reevelobo/unseenstudio"><img src="https://img.shields.io/badge/Source-reevelobo%2Funseenstudio-181717?style=flat-square&logo=github&logoColor=white" alt="Source code: github.com/reevelobo/unseenstudio"></a>
+</p>
+
+### 3. Vaitor: AI-Native Collaboration Platform *(in progress)*
+Team chat, document sharing and video meetings with an AI assistant in every conversation. Claude powers reply suggestions, summaries and long-term memory through an AI gateway, with Entra ID SSO, per-user usage limits and consent controls.
+
+<img src="assets/vaitor-architecture.svg" alt="Vaitor platform architecture on Azure: a React 19 browser app with Entra ID single sign-on; a web app, .NET 10 API and SignalR hub on App Service in a VNet; an AI gateway calling Claude, with Voyage embeddings and Langfuse tracing; Azure SQL, a vector database, Key Vault and Blob Storage; Function Apps, Azure Maps, Communication Services and Outlook calendar; Application Insights, Log Analytics and 12 alert rules; GitHub Actions and Terraform delivery. Mapped to the five Azure Well-Architected pillars." width="100%">
+
+<p>
+  <img align="right" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
+  <img align="right" src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+  <img align="right" src="assets/tech/signalr.svg" alt="SignalR">
+  <img align="right" src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
+  <img align="right" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+  <img align="right" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
+  <img align="right" src="assets/tech/azure.svg" alt="Azure">
+  <a href="https://github.com/vaitor-prod/app-services"><img src="https://img.shields.io/badge/Source-vaitor--prod%2Fapp--services%20%C2%B7%20private-181717?style=flat-square&logo=github&logoColor=white" alt="Source: github.com/vaitor-prod/app-services (private repository, access on request)"></a>
+</p>
+
+### 4. Self-Service Internal Developer Platform
+Teams request infrastructure and scaffold new application services from a catalog form, with no engineering ticket. Every request runs through GitHub Actions workflows that provision AKS clusters and generate the service, with complete infrastructure traceability from request to resource.
+
+<img src="assets/idp-flow.svg" alt="Flow: catalog request, GitHub Actions workflows, then provision AKS clusters and scaffold application services. 60% faster provisioning." width="100%">
+
+<p>
+  <img align="right" src="assets/tech/servicenow.svg" alt="ServiceNow">
+  <img align="right" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img align="right" src="https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="AKS">
+  <img align="right" src="assets/tech/azure.svg" alt="Azure">
+  <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
+</p>
+
+### 5. Automated Compliance and Remediation for Cloud Infrastructure
+CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
+
+<img src="assets/compliance-loop.svg" alt="Loop: CIS benchmarks to class-based DSC to Guest Configuration and Azure Policy, then audit and remediate in a closed loop with a full audit trail." width="100%">
+
+<p>
+  <img align="right" src="assets/tech/azure-policy.svg" alt="Azure Policy">
+  <img align="right" src="assets/tech/guest-configuration.svg" alt="Guest Configuration">
+  <img align="right" src="assets/tech/powershell-dsc.svg" alt="PowerShell DSC">
+  <img align="right" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img align="right" src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
+</p>
+
+### 6. Tag-Driven Monitoring for Hybrid Compute
+Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: 75% less manual configuration time.**
+
+<p>
+  <img align="right" src="assets/tech/automation-runbooks.svg" alt="Automation Runbooks">
+  <img align="right" src="assets/tech/function-apps.svg" alt="Function Apps">
+  <img align="right" src="assets/tech/logic-apps.svg" alt="Logic Apps">
+  <img align="right" src="assets/tech/azure-monitor.svg" alt="Azure Monitor">
+  <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
 </p>
 
 ## 🏅 Certifications
