@@ -65,6 +65,10 @@ Team chat, document sharing and video meetings with an AI assistant in every con
 ### 5. Blindtype: Gamified Touch-Typing Trainer
 Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy. A 100-level journey with bosses and daily quests, 12 typing games, and an analytics dashboard with per-key heatmaps and error patterns. Zero dependencies: a vanilla JavaScript front end and a small Python standard-library server, with progress stored locally in SQLite.
 
+<p align="center">
+  <img src="https://github.com/reevelobo/blindtype/raw/main/docs/hero.png" alt="Blindtype dashboard showing level progress, typing stats and analytics." width="80%">
+</p>
+
 **Source:** [github.com/reevelobo/blindtype](https://github.com/reevelobo/blindtype)
 
 `JavaScript` `Python` `SQLite`
