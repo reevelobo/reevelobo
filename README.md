@@ -62,6 +62,24 @@ Team chat, document sharing and video meetings with an AI assistant in every con
 
 `React` `.NET` `GraphQL` `SignalR` `Azure` `Terraform` `Claude`
 
+### 5. Blindtype: Gamified Touch-Typing Trainer
+Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy. A 100-level journey with bosses and daily quests, 12 typing games, and an analytics dashboard with per-key heatmaps and error patterns. Zero dependencies: a vanilla JavaScript front end and a small Python standard-library server, with progress stored locally in SQLite.
+
+**Source:** [github.com/reevelobo/blindtype](https://github.com/reevelobo/blindtype)
+
+`JavaScript` `Python` `SQLite`
+
+### 6. Unseen Studio: Immersive 3D Web Experience *(UI/UX showcase)*
+A three.js rebuild of an award-style studio website, built to showcase UI/UX and motion design: scroll-driven 3D rooms, a DOM-to-WebGL project list with category filtering, page-wipe transitions and an explorable image world. Served by an ASP.NET (.NET 10) host with PostgreSQL, and containerised. The GIF shows the projects list scrolling and filtering.
+
+<p align="center">
+  <img src="https://github.com/reevelobo/unseenstudio/raw/main/docs/media/projects-scroll.gif" alt="Unseen Studio projects page: a WebGL project list scrolling and filtering by category." width="80%">
+</p>
+
+**Source:** [github.com/reevelobo/unseenstudio](https://github.com/reevelobo/unseenstudio)
+
+`three.js` `Vite` `WebGL` `.NET` `PostgreSQL` `Docker`
+
 ## 🏅 Certifications
 
 <p align="center">
