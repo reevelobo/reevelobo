@@ -1,0 +1,136 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Reeve Lobo, Platform Engineer. Platform Engineering, Kubernetes, Azure, AI Applications." width="100%">
+</p>
+
+<p align="center">
+  <b>Platform engineer</b> building self-service cloud infrastructure.<br>
+  Started as a ServiceNow developer, now building AI-native applications.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/reevelobo/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:reevelobo@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <!-- <a href="[PORTFOLIO-URL]"><img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a> -->
+  <!-- <a href="[RESUME-URL]"><img src="https://img.shields.io/badge/Resume-PDF-2ea44f?style=for-the-badge" alt="Resume"></a> -->
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-5%20years-2dd4bf?style=flat-square" alt="5 years of experience">
+  <img src="https://img.shields.io/badge/Certifications-9-818cf8?style=flat-square" alt="9 certifications">
+  <img src="https://img.shields.io/badge/Based%20in-Bangalore%2C%20India-64748b?style=flat-square" alt="Bangalore, India">
+  <img src="https://img.shields.io/badge/Open%20to-Platform%20Engineering%20roles-34d399?style=flat-square" alt="Open to platform engineering roles">
+  <img src="https://img.shields.io/badge/Studying-CKA-fbbf24?style=flat-square" alt="Studying for CKA">
+</p>
+
+<p align="center">
+  <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to platform engineer today, towards AI application developer." width="100%">
+</p>
+
+## 🎯 What I'm good at
+
+- **Self-service platforms:** cut application provisioning time by 60%, so non-technical teams deploy without engineering support.
+- **Compliance as code:** CIS benchmark audit and remediation, with a complete audit trail for every action.
+- **Automation at scale:** 75% less manual configuration for monitoring across subscriptions.
+
+## 🚀 Featured projects
+
+### 1. Self-Service Internal Developer Platform
+Teams request infrastructure and scaffold new application services from a catalog form, with no engineering ticket. Every request runs through GitHub Actions workflows that provision AKS clusters and generate the service, with complete infrastructure traceability from request to resource.
+
+<img src="assets/idp-flow.svg" alt="Flow: catalog request, GitHub Actions workflows, then provision AKS clusters and scaffold application services. 60% faster provisioning." width="100%">
+
+`Azure` `AKS` `GitHub Actions` `ServiceNow`
+
+### 2. Automated Compliance and Remediation for Cloud Infrastructure
+CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
+
+<img src="assets/compliance-loop.svg" alt="Loop: CIS benchmarks to class-based DSC to Guest Configuration and Azure Policy, then audit and remediate in a closed loop with a full audit trail." width="100%">
+
+`Terraform` `GitHub Actions` `PowerShell DSC` `Guest Configuration` `Azure Policy`
+
+### 3. Tag-Driven Monitoring for Hybrid Compute
+Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: 75% less manual configuration time.**
+
+`Azure Monitor` `Logic Apps` `Function Apps` `Automation Runbooks`
+
+### 4. Vaitor: AI-Native Collaboration Platform *(in progress)*
+Team chat, document sharing and video meetings with an AI assistant in every conversation. Claude powers reply suggestions, summaries and long-term memory through an AI gateway, with Entra ID SSO, per-user usage limits and consent controls.
+
+<img src="assets/vaitor-architecture.svg" alt="Vaitor platform architecture on Azure: a React 19 browser app with Entra ID single sign-on; a web app, .NET 10 API and SignalR hub on App Service in a VNet; an AI gateway calling Claude, with Voyage embeddings and Langfuse tracing; Azure SQL, a vector database, Key Vault and Blob Storage; Function Apps, Azure Maps, Communication Services and Outlook calendar; Application Insights, Log Analytics and 12 alert rules; GitHub Actions and Terraform delivery. Mapped to the five Azure Well-Architected pillars." width="100%">
+
+**Source:** [github.com/vaitor-prod/app-services](https://github.com/vaitor-prod/app-services) *(private repository, access on request)*
+
+`React` `.NET` `GraphQL` `SignalR` `Azure` `Terraform` `Claude`
+
+## 🏅 Certifications
+
+<p align="center">
+  <img src="assets/kubestronaut-pyramid.svg" alt="Road to Golden Kubestronaut: a pyramid of the 17 required certifications. CKAD is certified, CKA is in progress, and the rest are greyed out. Golden Kubestronaut is the summit." width="100%">
+</p>
+
+<p align="center">
+  <sub>Official requirements: <a href="https://training.linuxfoundation.org/certification/golden-kubestronaut-bundle/">Golden Kubestronaut</a> · <a href="https://www.cncf.io/training/kubestronaut/kubestronaut-faq/">Kubestronaut FAQ</a></sub>
+</p>
+
+<p align="center">
+  <img src="assets/trophy-cabinet.svg" alt="Certification trophy cabinet with four shelves of badges, earned in full colour and the rest in greyscale. Cloud and DevOps, 6 of 10 earned: Azure AZ-900, AWS Cloud Practitioner, Google Cloud Digital Leader, Azure AZ-204, Platform Engineering Certified Professional and Azure AZ-400, with Azure AZ-305, Terraform Associate, GitHub Actions and Terraform Professional next. AI, 2 of 7 earned: Claude Developer and Architect Foundations, with Claude Architect Professional next and Claude Associate and three NVIDIA exams planned. Application development and Security are planned." width="100%">
+</p>
+
+<p align="center">
+  <sub><b>Verify the badges:</b>
+  AZ-900 (link coming) ·
+  <a href="https://www.credly.com/badges/6f325a9d-ca72-473d-8090-0ac20bd4b29e/linked_in_profile">CKAD</a> ·
+  <a href="https://learn.microsoft.com/en-us/users/reevelobo-0650/credentials/3dcd396ccb33592a">AZ-204</a> ·
+  <a href="https://www.virtualbadge.io/certificate-validator?credential=e0702668-9930-45bd-8165-234077c7130b">Platform Engineering Certified Professional</a> ·
+  <a href="https://learn.microsoft.com/en-us/users/reevelobo-0650/credentials/eb289a8405a6e9a9">AZ-400</a> ·
+  <a href="https://www.credly.com/badges/c7381798-02b1-4bbe-9fe0-a8adbe49bb8e/linked_in_profile">AWS Cloud Practitioner</a> ·
+  <a href="https://www.credly.com/badges/34f4305b-1282-4303-b3e5-ec23204f5fae/linked_in_profile">Google Cloud Digital Leader</a> ·
+  <a href="https://www.credly.com/badges/4ab20843-93a3-4ce1-8317-da4e2e1301ce/linked_in_profile">Claude Architect, Foundations</a> ·
+  <a href="https://www.credly.com/badges/a7b61627-9cf8-434f-92c6-73415d288b45/linked_in_profile">Claude Developer, Foundations</a></sub>
+</p>
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,githubactions&perline=6" alt="Azure, Kubernetes, Docker, Terraform, Ansible, GitHub Actions"><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,bash,powershell&perline=8" alt="C#, .NET, TypeScript, React, GraphQL, Python, Bash, PowerShell">
+</p>
+
+| Area | Tools |
+|---|---|
+| Platform engineering | Internal developer platforms, self-service provisioning, service scaffolding, golden paths |
+| Cloud | Azure (AKS, Azure Local, Functions, Logic Apps, Automation Runbooks, Azure SQL, Entra ID) |
+| Containers and Kubernetes | AKS, Docker, Helm; CKAD certified, working towards CKA and CKS |
+| Infrastructure as code | Terraform, Ansible, PowerShell DSC (class-based), Azure Guest Configuration |
+| CI/CD | GitHub Actions |
+| Governance and compliance | Azure Policy, CIS benchmarks, audit and remediation pipelines |
+| Observability | Azure Monitor, tag-driven alerting |
+| ITSM and workflow | ServiceNow (developer background): service catalog, incident and change management integrations |
+| Languages | C#, TypeScript, JavaScript, Python, PowerShell, Bash, HCL |
+| Application development | .NET, React, GraphQL (HotChocolate), SignalR |
+| AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
+
+## 💼 Experience
+
+**5 years in enterprise cloud and automation**
+
+| Focus | What I did |
+|---|---|
+| **Platform engineering** | Built a self-service internal developer platform (60% faster provisioning), a closed-loop compliance and remediation pipeline against CIS benchmarks, and tag-driven monitoring for hybrid compute (75% less manual configuration). |
+| **ServiceNow development** | Where I started: workflow and ITSM automation, which still shapes how I connect platforms to incident and change management. |
+| **Building now** | Vaitor, an AI-native collaboration platform, with a Kubernetes and Claude certification path alongside. |
+
+<!--
+## 🎓 Education
+[Degree], [University] ([year])
+-->
+
+<!--
+## 📈 GitHub activity
+![Stats](https://github-readme-stats.vercel.app/api?username=[GITHUB-USERNAME]&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=[GITHUB-USERNAME]&layout=compact&hide_border=true&theme=tokyonight)
+-->
+
+---
+
+<p align="center"><i>Recruiters: the quickest way to reach me is <a href="mailto:reevelobo@gmail.com">email</a> or <a href="https://www.linkedin.com/in/reevelobo/">LinkedIn</a>.</i></p>

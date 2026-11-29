@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Closed-loop compliance and remediation pipeline</title>
+  <desc id="d">CIS benchmark controls are written as class-based PowerShell DSC, packaged as Guest Configuration packages with generated Azure Policy definitions, then used to audit and remediate compute resources in a loop, with an audit trail for every action.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
+    </marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="300" rx="16" fill="#0f172a"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
+    <rect x="20"  y="40" width="160" height="96" rx="14" fill="#111c33" stroke="#2dd4bf" stroke-width="1.5"/>
+    <text x="100" y="80"  font-size="16" font-weight="700" fill="#e2e8f0">CIS benchmarks</text>
+    <text x="100" y="106" font-size="13" fill="#94a3b8">controls to enforce</text>
+
+    <rect x="220" y="40" width="160" height="96" rx="14" fill="#111c33" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="300" y="80"  font-size="16" font-weight="700" fill="#e2e8f0">Class-based DSC</text>
+    <text x="300" y="106" font-size="13" fill="#94a3b8">PowerShell</text>
+
+    <rect x="420" y="40" width="160" height="96" rx="14" fill="#111c33" stroke="#818cf8" stroke-width="1.5"/>
+    <text x="500" y="72"  font-size="16" font-weight="700" fill="#e2e8f0">Guest Config</text>
+    <text x="500" y="96"  font-size="13" fill="#cbd5e1">+ Azure Policy</text>
+    <text x="500" y="116" font-size="12" fill="#94a3b8">generated from the DSC</text>
+
+    <rect x="620" y="40" width="160" height="96" rx="14" fill="#111c33" stroke="#34d399" stroke-width="1.5"/>
+    <text x="700" y="80"  font-size="16" font-weight="700" fill="#e2e8f0">Audit</text>
+    <text x="700" y="106" font-size="13" fill="#94a3b8">one-click, on compute</text>
+
+    <rect x="820" y="40" width="160" height="96" rx="14" fill="#111c33" stroke="#34d399" stroke-width="1.5"/>
+    <text x="900" y="80"  font-size="16" font-weight="700" fill="#e2e8f0">Remediate</text>
+    <text x="900" y="106" font-size="13" fill="#94a3b8">drift fixed automatically</text>
+
+    <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)">
+      <line x1="182" y1="88" x2="217" y2="88"/>
+      <line x1="382" y1="88" x2="417" y2="88"/>
+      <line x1="582" y1="88" x2="617" y2="88"/>
+      <line x1="782" y1="88" x2="817" y2="88"/>
+    </g>
+    <!-- loop back -->
+    <path d="M900 140 C900 196 700 196 700 142" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrA)"/>
+    <text x="800" y="186" font-size="13" fill="#fbbf24">closed loop</text>
+
+    <rect x="20" y="226" width="960" height="44" rx="10" fill="#111c33" stroke="#334155"/>
+    <rect x="20" y="226" width="6" height="44" rx="3" fill="url(#accent)"/>
+    <text x="500" y="253" font-size="15" fill="#cbd5e1">Audit trail for every action, tied into incident and change management</text>
+  </g>
+</svg>
