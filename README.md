@@ -71,14 +71,17 @@ Team chat, document sharing and video meetings with an AI assistant in every con
 <img src="assets/vaitor-architecture.svg" alt="Vaitor platform architecture on Azure: a React 19 browser app with Entra ID single sign-on; a web app, .NET 10 API and SignalR hub on App Service in a VNet; an AI gateway calling Claude, with Voyage embeddings and Langfuse tracing; Azure SQL, a vector database, Key Vault and Blob Storage; Function Apps, Azure Maps, Communication Services and Outlook calendar; Application Insights, Log Analytics and 12 alert rules; GitHub Actions and Terraform delivery. Mapped to the five Azure Well-Architected pillars." width="100%">
 
 <p>
-  <img align="right" src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
-  <img align="right" src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
-  <img align="right" src="assets/tech/signalr.svg" alt="SignalR">
   <img align="right" src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL">
   <img align="right" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
   <img align="right" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
   <img align="right" src="assets/tech/azure.svg" alt="Azure">
   <a href="https://github.com/vaitor-prod/app-services"><img src="https://img.shields.io/badge/Source-vaitor--prod%2Fapp--services%20%C2%B7%20private-181717?style=flat-square&logo=github&logoColor=white" alt="Source: github.com/vaitor-prod/app-services (private repository, access on request)"></a>
+</p>
+
+<p align="right">
+  <img src="assets/tech/signalr.svg" alt="SignalR">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
 </p>
 
 ### 4. Self-Service Internal Developer Platform
