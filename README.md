@@ -26,11 +26,12 @@
   <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to infrastructure and DevOps engineer today, towards AI platform engineer: model training and inference with Kubernetes and Go." width="100%">
 </p>
 
-## 🎯 What I'm good at
+## 🤝 What I bring to a team
 
-- **Self-service platforms:** cut application provisioning time by 60%, so non-technical teams deploy without engineering support.
-- **Compliance as code:** CIS benchmark audit and remediation, with a complete audit trail for every action.
-- **Automation at scale:** 75% less manual configuration for monitoring across subscriptions.
+- **Dependable support:** quick to step in when a teammate is stuck, from a minor error to a production issue, while keeping priorities in view.
+- **Calm problem-solving:** listens first, gets to the root of an issue, and stays with it until there's a sound fix.
+- **Fast, disciplined learning:** takes on unfamiliar technology with consistency and persistence, wherever the project needs it.
+- **Purpose beyond the task:** driven to build as an AI Platform Engineer, to help India grow and, in time, to make a difference more widely.
 
 ## 🚀 Featured projects
 
