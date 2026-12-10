@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Infrastructure and DevOps engineer</b> building self-service cloud infrastructure.<br>
-  Started as a ServiceNow developer, now heading towards AI Platform Engineering: training and inference with Kubernetes and Go.
+  Started as a ServiceNow developer, now heading towards AI Platform Engineering: model training and inference with Kubernetes and Go.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to infrastructure and DevOps engineer today, towards AI platform engineer: training and inference with Kubernetes and Go." width="100%">
+  <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to infrastructure and DevOps engineer today, towards AI platform engineer: model training and inference with Kubernetes and Go." width="100%">
 </p>
 
 ## 🎯 What I'm good at
