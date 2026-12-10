@@ -206,13 +206,13 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,kubernetes,docker,terraform,ansible,githubactions&perline=6" alt="Azure, Kubernetes, Docker, Terraform, Ansible, GitHub Actions"><br>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,bash,powershell&perline=8" alt="C#, .NET, TypeScript, React, GraphQL, Python, Bash, PowerShell">
+  <b>Primary</b><br>
+  <img src="https://skillicons.dev/icons?i=azure,kubernetes,terraform,docker,ansible,go,powershell,githubactions,bash&perline=9" alt="Primary: Azure, Kubernetes, Terraform, Docker, Ansible, Go, PowerShell, GitHub Actions, Bash">
 </p>
 
 <p align="center">
-  <sub><b>Currently learning</b></sub><br>
-  <img src="https://skillicons.dev/icons?i=go,rust" alt="Currently learning: Go, Rust">
+  <b>Secondary</b><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,rust&perline=7" alt="Secondary: C#, .NET, TypeScript, React, GraphQL, Python, Rust">
 </p>
 
 | Area | Tools |
@@ -225,10 +225,9 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
 | Governance and compliance | Azure Policy, CIS benchmarks, audit and remediation pipelines |
 | Observability | Azure Monitor, tag-driven alerting |
 | ITSM and workflow | ServiceNow (developer background): service catalog, incident and change management integrations |
-| Languages | C#, TypeScript, JavaScript, Python, PowerShell, Bash, HCL |
+| Languages | Go, PowerShell, Bash, HCL, C#, TypeScript, JavaScript, Python, Rust |
 | Application development | .NET, React, GraphQL (HotChocolate), SignalR |
 | AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
-| Currently learning | Go, Rust |
 
 ## 💼 Experience
 
