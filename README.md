@@ -44,12 +44,6 @@ A local app I built to run my own certification path. It plans every day's lesso
   <img src="assets/tracker/dashboard-hover.gif" alt="Hovering Dashboard in the sidebar opens a glass card with the next certification, learning speed, pace versus plan and consistency." width="100%">
 </p>
 
-**Milestone forecast:** "what if I only complete 65% of each day's plan?" shows which exams would be missed.
-
-<p align="center">
-  <img src="assets/tracker/milestone-forecast.gif" alt="Moving the what-if slider turns the exam timelines from green on track to red missed, then back to the real pace." width="100%">
-</p>
-
 **Search everything (⌘K):** one search across readings, lessons, notes and saved commands.
 
 <p align="center">
