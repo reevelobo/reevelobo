@@ -36,7 +36,11 @@
 ## 🚀 Featured projects
 
 ### 1. Golden Kubestronaut Tracker: Study Planner for 17 Certifications
-A local app I built to run my own certification path. It plans every day's lessons, labs and practice tasks around the exam dates, carries unfinished work forward and warns when an exam is at risk. Zero dependencies in the web app: a vanilla JavaScript front end and a Python standard-library server with SQLite.
+<img align="right" src="assets/tracker/study-widget.png" alt="Desktop widget showing the Kubestronaut Tracker day streak." width="170">
+
+A local app I built to run my own certification path. It plans every day's lessons, labs and practice tasks around the exam dates, carries unfinished work forward and warns when an exam is at risk. Zero dependencies in the web app: a vanilla JavaScript front end and a Python standard-library server with SQLite. A native SwiftUI desktop widget keeps the daily study streak in view.
+
+<br clear="right">
 
 **Dashboard hover card:** next exam, learning speed, pace against plan and consistency, without leaving the page.
 
@@ -54,12 +58,6 @@ A local app I built to run my own certification path. It plans every day's lesso
 
 <p align="center">
   <img src="assets/tracker/journey.gif" alt="Scrolling the certification timeline and hovering a day to list its planned tasks." width="100%">
-</p>
-
-**Desktop widget:** a native SwiftUI companion that keeps the daily study streak on the desktop.
-
-<p align="center">
-  <img src="assets/tracker/study-widget.png" alt="Desktop widget showing the Kubestronaut Tracker day streak." width="200">
 </p>
 
 <p>
