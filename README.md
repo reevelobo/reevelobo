@@ -210,6 +210,11 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
   <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,bash,powershell&perline=8" alt="C#, .NET, TypeScript, React, GraphQL, Python, Bash, PowerShell">
 </p>
 
+<p align="center">
+  <sub><b>Currently learning</b></sub><br>
+  <img src="https://skillicons.dev/icons?i=go,rust" alt="Currently learning: Go, Rust">
+</p>
+
 | Area | Tools |
 |---|---|
 | Platform engineering | Internal developer platforms, self-service provisioning, service scaffolding, golden paths |
@@ -223,6 +228,7 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
 | Languages | C#, TypeScript, JavaScript, Python, PowerShell, Bash, HCL |
 | Application development | .NET, React, GraphQL (HotChocolate), SignalR |
 | AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
+| Currently learning | Go, Rust |
 
 ## 💼 Experience
 
