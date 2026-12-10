@@ -34,7 +34,48 @@
 
 ## 🚀 Featured projects
 
-### 1. Blindtype: Gamified Touch-Typing Trainer
+### 1. Golden Kubestronaut Tracker: Study Planner for 17 Certifications
+A local app I built to run my own certification path. It plans every day's lessons, labs and practice tasks around the exam dates, carries unfinished work forward and warns when an exam is at risk. Zero dependencies in the web app: a vanilla JavaScript front end and a Python standard-library server with SQLite.
+
+**Dashboard hover card:** next exam, learning speed, pace against plan and consistency, without leaving the page.
+
+<p align="center">
+  <img src="assets/tracker/dashboard-hover.gif" alt="Hovering Dashboard in the sidebar opens a glass card with the next certification, learning speed, pace versus plan and consistency." width="100%">
+</p>
+
+**Milestone forecast:** "what if I only complete 65% of each day's plan?" shows which exams would be missed.
+
+<p align="center">
+  <img src="assets/tracker/milestone-forecast.gif" alt="Moving the what-if slider turns the exam timelines from green on track to red missed, then back to the real pace." width="100%">
+</p>
+
+**Search everything (⌘K):** one search across readings, lessons, notes and saved commands.
+
+<p align="center">
+  <img src="assets/tracker/search.gif" alt="Opening the search palette, filtering to saved commands and finding kubectl rollout commands." width="100%">
+</p>
+
+**Journey timeline:** every exam in order, with the tasks planned for any day on hover.
+
+<p align="center">
+  <img src="assets/tracker/journey.gif" alt="Scrolling the certification timeline and hovering a day to list its planned tasks." width="100%">
+</p>
+
+**Desktop widget:** a native SwiftUI companion that keeps the daily study streak on the desktop, here next to the one for Blindtype.
+
+<p align="center">
+  <img src="assets/tracker/study-widget.png" alt="Two desktop widget cards showing day streaks for Blindtype and the Kubestronaut Tracker." width="396">
+</p>
+
+<p>
+  <img align="right" src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img align="right" src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img align="right" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img align="right" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Source-Private%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private project">
+</p>
+
+### 2. Blindtype: Gamified Touch-Typing Trainer
 Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy. A 100-level journey with bosses and daily quests, 12 typing games, and an analytics dashboard with per-key heatmaps and error patterns. Zero dependencies: a vanilla JavaScript front end and a small Python standard-library server, with progress stored locally in SQLite.
 
 <p align="center">
@@ -48,7 +89,7 @@ Learn to type without looking, from first keystroke to 150 WPM at 100% accuracy.
   <a href="https://github.com/reevelobo/blindtype"><img src="https://img.shields.io/badge/Source-reevelobo%2Fblindtype-181717?style=flat-square&logo=github&logoColor=white" alt="Source code: github.com/reevelobo/blindtype"></a>
 </p>
 
-### 2. Unseen Studio: Immersive 3D Web Experience *(UI/UX showcase)*
+### 3. Unseen Studio: Immersive 3D Web Experience *(UI/UX showcase)*
 A three.js rebuild of an award-style studio website, built to showcase UI/UX and motion design: scroll-driven 3D rooms, a DOM-to-WebGL project list with category filtering, page-wipe transitions and an explorable image world. Served by an ASP.NET (.NET 10) host with PostgreSQL, and containerised. The GIF shows the projects list scrolling and filtering.
 
 <p align="center">
@@ -68,7 +109,7 @@ A three.js rebuild of an award-style studio website, built to showcase UI/UX and
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 </p>
 
-### 3. Vaitor: AI-Native Collaboration Platform *(in progress)*
+### 4. Vaitor: AI-Native Collaboration Platform *(in progress)*
 Team chat, document sharing and video meetings with an AI assistant in every conversation. Claude powers reply suggestions, summaries and long-term memory through an AI gateway, with Entra ID SSO, per-user usage limits and consent controls.
 
 <img src="assets/vaitor-architecture.svg" alt="Vaitor platform architecture on Azure: a React 19 browser app with Entra ID single sign-on; a web app, .NET 10 API and SignalR hub on App Service in a VNet; an AI gateway calling Claude, with Voyage embeddings and Langfuse tracing; Azure SQL, a vector database, Key Vault and Blob Storage; Function Apps, Azure Maps, Communication Services and Outlook calendar; Application Insights, Log Analytics and 12 alert rules; GitHub Actions and Terraform delivery. Mapped to the five Azure Well-Architected pillars." width="100%">
@@ -87,7 +128,7 @@ Team chat, document sharing and video meetings with an AI assistant in every con
   <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude">
 </p>
 
-### 4. Self-Service Internal Developer Platform
+### 5. Self-Service Internal Developer Platform
 Teams request infrastructure and scaffold new application services from a catalog form, with no engineering ticket. Every request runs through GitHub Actions workflows that provision AKS clusters and generate the service, with complete infrastructure traceability from request to resource.
 
 <img src="assets/idp-flow.svg" alt="Flow: catalog request, GitHub Actions workflows, then provision AKS clusters and scaffold application services. 60% faster provisioning." width="100%">
@@ -100,7 +141,7 @@ Teams request infrastructure and scaffold new application services from a catalo
   <img src="https://img.shields.io/badge/Source-Private%20enterprise%20project-475569?style=flat-square&logo=github&logoColor=white" alt="Source: private enterprise project">
 </p>
 
-### 5. Automated Compliance and Remediation for Cloud Infrastructure
+### 6. Automated Compliance and Remediation for Cloud Infrastructure
 CIS benchmark controls are written as class-based PowerShell DSC, then delivered as Azure Guest Configuration packages, stored and managed in Azure Storage Accounts, with generated Azure Policy definitions. A closed-loop pipeline audits compute resources and remediates drift, with one-click audits.
 
 <img src="assets/compliance-loop.svg" alt="Loop: CIS benchmarks to class-based DSC to Guest Configuration and Azure Policy, then audit and remediate in a closed loop with a full audit trail." width="100%">
@@ -118,7 +159,7 @@ CIS benchmark controls are written as class-based PowerShell DSC, then delivered
   <img src="assets/tech/storage-accounts.svg" alt="Storage Accounts">
 </p>
 
-### 6. Tag-Driven Monitoring for Hybrid Compute
+### 7. Tag-Driven Monitoring for Hybrid Compute
 Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: 75% less manual configuration time.**
 
 <p>
