@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Reeve Lobo, Platform Engineer. Platform Engineering, Kubernetes, Azure, AI Applications." width="100%">
+  <img src="assets/banner.svg" alt="Reeve Lobo, Platform Engineer. Platform Engineering, Kubernetes, Azure, AI Infrastructure." width="100%">
 </p>
 
 <p align="center">
   <b>Platform engineer</b> building self-service cloud infrastructure.<br>
-  Started as a ServiceNow developer, now building AI-native applications.
+  Started as a ServiceNow developer, now heading into AI infrastructure: training and inference with Kubernetes and Go.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to platform engineer today, towards AI application developer." width="100%">
+  <img src="assets/journey.svg" alt="Career direction: ServiceNow developer, to platform engineer today, towards AI infrastructure: training and inference with Kubernetes and Go." width="100%">
 </p>
 
 ## 🎯 What I'm good at

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
   <title id="t">Career direction</title>
-  <desc id="d">From ServiceNow developer, to platform engineer today, towards AI application developer.</desc>
+  <desc id="d">From ServiceNow developer, to platform engineer today, towards AI infrastructure: training and inference with Kubernetes and Go.</desc>
   <style>
     @keyframes pulse { 0%,100% { opacity: .9 } 50% { opacity: .35 } }
     .now { animation: pulse 2.4s ease-in-out infinite; }
@@ -34,10 +34,10 @@
     <!-- stage 3 (goal) -->
     <rect x="708" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="7 5"/>
     <text x="843" y="38" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">WHERE I'M HEADED</text>
-    <text x="843" y="96" font-size="21" font-weight="700" fill="#e2e8f0">AI application developer</text>
-    <text x="843" y="130" font-size="14" fill="#94a3b8">Full-stack with .NET and React,</text>
-    <text x="843" y="152" font-size="14" fill="#94a3b8">built on Claude</text>
-    <text x="843" y="182" font-size="13" fill="#a5b4fc" font-weight="600">Vaitor · Claude Architect path</text>
+    <text x="843" y="96" font-size="21" font-weight="700" fill="#e2e8f0">AI infrastructure engineer</text>
+    <text x="843" y="130" font-size="14" fill="#94a3b8">Infrastructure for AI training</text>
+    <text x="843" y="152" font-size="14" fill="#94a3b8">and inference workloads</text>
+    <text x="843" y="182" font-size="13" fill="#a5b4fc" font-weight="600">Kubernetes · Go</text>
 
     <g stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arr)">
       <line x1="298" y1="135" x2="358" y2="135"/>
