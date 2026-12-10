@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
   <title id="t">Career direction</title>
-  <desc id="d">From ServiceNow developer, to platform engineer today, towards AI infrastructure: training and inference with Kubernetes and Go.</desc>
+  <desc id="d">From ServiceNow developer, to platform and DevOps engineer today, towards AI platform engineer: training and inference with Kubernetes and Go.</desc>
   <style>
     @keyframes pulse { 0%,100% { opacity: .9 } 50% { opacity: .35 } }
     .now { animation: pulse 2.4s ease-in-out infinite; }
@@ -26,7 +26,7 @@
     <rect class="now" x="364" y="46" width="278" height="178" rx="16" fill="none" stroke="#2dd4bf" stroke-width="3"/>
     <rect x="368" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#2dd4bf" stroke-width="1.5"/>
     <text x="503" y="38" font-size="12" fill="#2dd4bf" letter-spacing="2" font-weight="700">WHERE I AM</text>
-    <text x="503" y="96" font-size="21" font-weight="700" fill="#ffffff">Platform engineer</text>
+    <text x="503" y="96" font-size="19" font-weight="700" fill="#ffffff">Platform &amp; DevOps Engineer</text>
     <text x="503" y="130" font-size="14" fill="#cbd5e1">Self-service platforms,</text>
     <text x="503" y="152" font-size="14" fill="#cbd5e1">compliance as code, Azure</text>
     <text x="503" y="182" font-size="13" fill="#2dd4bf" font-weight="600">Kubernetes: CKAD → CKA → CKS</text>
@@ -34,7 +34,7 @@
     <!-- stage 3 (goal) -->
     <rect x="708" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="7 5"/>
     <text x="843" y="38" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">WHERE I'M HEADED</text>
-    <text x="843" y="96" font-size="21" font-weight="700" fill="#e2e8f0">AI infrastructure engineer</text>
+    <text x="843" y="96" font-size="21" font-weight="700" fill="#e2e8f0">AI Platform Engineer</text>
     <text x="843" y="130" font-size="14" fill="#94a3b8">Infrastructure for AI training</text>
     <text x="843" y="152" font-size="14" fill="#94a3b8">and inference workloads</text>
     <text x="843" y="182" font-size="13" fill="#a5b4fc" font-weight="600">Kubernetes · Go</text>
