@@ -56,10 +56,10 @@ A local app I built to run my own certification path. It plans every day's lesso
   <img src="assets/tracker/journey.gif" alt="Scrolling the certification timeline and hovering a day to list its planned tasks." width="100%">
 </p>
 
-**Desktop widget:** a native SwiftUI companion that keeps the daily study streak on the desktop, here next to the one for Blindtype.
+**Desktop widget:** a native SwiftUI companion that keeps the daily study streak on the desktop.
 
 <p align="center">
-  <img src="assets/tracker/study-widget.png" alt="Two desktop widget cards showing day streaks for Blindtype and the Kubestronaut Tracker." width="396">
+  <img src="assets/tracker/study-widget.png" alt="Desktop widget showing the Kubestronaut Tracker day streak." width="200">
 </p>
 
 <p>
