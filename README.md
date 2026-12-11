@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Reeve Lobo, Infrastructure and DevSecOps Lead Engineer. DevSecOps, Kubernetes, Azure, AI Infrastructure." width="100%">
+  <img src="assets/banner.svg" alt="Reeve Lobo, DevSecOps Lead. DevSecOps, Kubernetes, Azure, AI Infrastructure." width="100%">
 </p>
 
 <p align="center">
-  <b>Infrastructure and DevSecOps lead engineer</b> building self-service cloud infrastructure.<br>
+  <b>DevSecOps lead</b> building self-service cloud infrastructure.<br>
   Started as a ServiceNow developer, now heading towards AI Platform Engineering: model training and inference with Kubernetes and Go.
 </p>
 
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/journey.svg" alt="Career journey: ServiceNow developer, then DevOps and automation developer, now infrastructure and DevSecOps lead engineer, next AI platform engineer." width="100%">
+  <img src="assets/journey.svg" alt="Career journey: ServiceNow developer, then DevOps and automation developer, now DevSecOps lead, next AI platform engineer." width="100%">
 </p>
 
 ## 🤝 What I bring to a team
@@ -35,7 +35,7 @@
 
 ## 💼 Experience
 
-### Infrastructure & DevSecOps Lead Engineer · IBM
+### DevSecOps Lead · IBM
 *Nov 2025 – present*
 
 Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
