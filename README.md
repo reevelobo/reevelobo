@@ -36,20 +36,58 @@
 ## 💼 Experience
 
 ### DevSecOps Lead · IBM
-*Nov 2025 – present*
+<img src="https://img.shields.io/badge/Nov%202025%20%E2%80%93%20present-34d399?style=flat-square" alt="Nov 2025 to present">
 
-Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
+> Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
 
-- **Faster delivery:** cut a pipeline from **2 hours to 21 minutes** and optimised Azure DevOps pipelines with sharding and multithreading.
-- **Safer releases:** built database test and deployment automation from scratch, added SonarQube and Checkmarx checks, and automated release notes.
-- **Leadership:** standardised ways of working, supports Azure production incidents, keeps stakeholders aligned and helps run stand-ups.
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4 align="center">⚡ Faster delivery</h4>
+<p align="center"><b>2 hours → 21 minutes</b></p>
+<p>Cut a pipeline from 2 hours to 21 minutes and optimised Azure DevOps pipelines with sharding and multithreading.</p>
+<p align="center"><code>Azure DevOps</code> <code>Sharding</code> <code>Multithreading</code></p>
+</td>
+<td width="33%" valign="top">
+<h4 align="center">🛡️ Safer releases</h4>
+<p align="center"><b>Built from scratch</b></p>
+<p>Database test and deployment automation, SonarQube and Checkmarx checks, and automated release notes.</p>
+<p align="center"><code>SonarQube</code> <code>Checkmarx</code> <code>CI/CD</code></p>
+</td>
+<td width="33%" valign="top">
+<h4 align="center">🧭 Leadership</h4>
+<p align="center"><b>Standardised ways of working</b></p>
+<p>Supports Azure production incidents, keeps stakeholders aligned and helps run stand-ups.</p>
+<p align="center"><code>Azure</code> <code>Incidents</code> <code>Stand-ups</code></p>
+</td>
+</tr>
+</table>
 
 ### DevOps and Automation Developer · Kyndryl, Client Innovation
-*2021 – 2025*
+<img src="https://img.shields.io/badge/2021%20%E2%80%93%202025-2dd4bf?style=flat-square" alt="2021 to 2025">
 
-- **Azure Local operations:** built Terraform modules, GitHub Actions and Python/PowerShell automation for tag-triggered onboarding, offboarding, monitoring, patching and backup. Setup went from **4 hours per server to 5 minutes**, and the client still uses it.
-- **Compliance as code:** turned CIS benchmarks into PowerShell class-based DSC packages, applied through Azure Guest Configuration and Azure Policy to audit and remediate Linux and Windows Server VMs.
-- **ServiceNow platform:** built a client service portal with custom widgets, a service catalog, business-rule automation and VMware integration.
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4 align="center">☁️ Azure Local operations</h4>
+<p align="center"><b>4 hours → 5 minutes per server</b></p>
+<p>Tag-triggered onboarding, offboarding, monitoring, patching and backup. The client still uses it.</p>
+<p align="center"><code>Terraform</code> <code>GitHub Actions</code> <code>Python</code> <code>PowerShell</code></p>
+</td>
+<td width="33%" valign="top">
+<h4 align="center">✅ Compliance as code</h4>
+<p align="center"><b>Audit and remediate</b></p>
+<p>CIS benchmarks turned into PowerShell class-based DSC packages, applied to Linux and Windows Server VMs.</p>
+<p align="center"><code>DSC</code> <code>Guest Configuration</code> <code>Azure Policy</code></p>
+</td>
+<td width="33%" valign="top">
+<h4 align="center">🧩 ServiceNow platform</h4>
+<p align="center"><b>A client service portal</b></p>
+<p>Custom widgets, a service catalog, business-rule automation and VMware integration.</p>
+<p align="center"><code>ServiceNow</code> <code>VMware</code></p>
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech stack
 
