@@ -1,48 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
   <title id="t">Reeve Lobo, DevSecOps Lead</title>
-  <desc id="d">Banner: Platform Engineering, Kubernetes, Azure, AI Infrastructure. Bangalore, India.</desc>
+  <desc id="d">Banner: DevSecOps, Kubernetes, Azure, AI Infrastructure. Bangalore, India. An illustration of cloud infrastructure, Kubernetes pods and an AI model stacked in layers.</desc>
+  <style>
+    .flow { stroke-dasharray: 4 8; animation: flow 1.2s linear infinite; }
+    .slow { animation-duration: 2.4s; }
+    .pod { animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -12 } }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
+    @media (prefers-reduced-motion: reduce) { .flow, .pod { animation: none } }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#1b1b4d"/>
-      <stop offset="1" stop-color="#0e3b4a"/>
+      <stop offset="0" stop-color="#080d1c"/><stop offset=".6" stop-color="#12163a"/><stop offset="1" stop-color="#0b2634"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2dd4bf"/>
-      <stop offset="1" stop-color="#818cf8"/>
+      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.5">
-      <stop offset="0" stop-color="#818cf8" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
-    </radialGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6366f1" stop-opacity=".35"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="18"/></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
-
-  <!-- decorative rings, right side -->
-  <g fill="none" stroke="url(#accent)" stroke-opacity="0.45">
-    <circle cx="985" cy="140" r="52" stroke-width="2"/>
-    <circle cx="985" cy="140" r="92" stroke-width="1.5" stroke-dasharray="3 9"/>
-    <circle cx="985" cy="140" r="132" stroke-width="1" stroke-opacity="0.3"/>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <ellipse cx="955" cy="140" rx="330" ry="230" fill="url(#glow)"/>
+    <ellipse cx="140" cy="300" rx="380" ry="200" fill="url(#glow2)"/>
+    <g><polygon points="780,228 955,274 955,286 780,240" fill="#0c1a38"/><polygon points="1130,228 955,274 955,286 1130,240" fill="#0f2044"/><polygon points="955,182 1130,228 955,274 780,228" fill="#13254a" stroke="#38bdf8" stroke-opacity="0.8" stroke-width="1.5"/></g><line x1="825" y1="231" x2="965" y2="264" stroke="#38bdf8" stroke-opacity=".18"/><line x1="855" y1="222" x2="995" y2="255" stroke="#38bdf8" stroke-opacity=".18"/><line x1="885" y1="213" x2="1025" y2="246" stroke="#38bdf8" stroke-opacity=".18"/><line class="flow" x1="790" y1="228" x2="790" y2="168" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><line class="flow" x1="955" y1="278" x2="955" y2="218" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><line class="flow" x1="1120" y1="228" x2="1120" y2="168" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><g><polygon points="790,168 955,212 955,222 790,178" fill="#0a222e"/><polygon points="1120,168 955,212 955,222 1120,178" fill="#0c2834"/><polygon points="955,124 1120,168 955,212 790,168" fill="#0f2f3d" stroke="#2dd4bf" stroke-opacity="0.8" stroke-width="1.5"/></g><g class="pod" style="animation-delay:0.00s"><polygon points="936,133 955,140 955,153 936,146" fill="#0f766e"/><polygon points="974,133 955,140 955,153 974,146" fill="#14b8a6"/><polygon points="955,126 974,133 955,140 936,133" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:1.75s"><polygon points="894,146 913,153 913,166 894,159" fill="#0f766e"/><polygon points="932,146 913,153 913,166 932,159" fill="#14b8a6"/><polygon points="913,139 932,146 913,153 894,146" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:0.35s"><polygon points="978,146 997,153 997,166 978,159" fill="#0f766e"/><polygon points="1016,146 997,153 997,166 1016,159" fill="#14b8a6"/><polygon points="997,139 1016,146 997,153 978,146" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:2.10s"><polygon points="852,159 871,166 871,179 852,172" fill="#0f766e"/><polygon points="890,159 871,166 871,179 890,172" fill="#14b8a6"/><polygon points="871,152 890,159 871,166 852,159" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:0.70s"><polygon points="936,159 955,166 955,179 936,172" fill="#0f766e"/><polygon points="974,159 955,166 955,179 974,172" fill="#14b8a6"/><polygon points="955,152 974,159 955,166 936,159" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:2.45s"><polygon points="1020,159 1039,166 1039,179 1020,172" fill="#0f766e"/><polygon points="1058,159 1039,166 1039,179 1058,172" fill="#14b8a6"/><polygon points="1039,152 1058,159 1039,166 1020,159" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:1.05s"><polygon points="894,172 913,179 913,192 894,185" fill="#0f766e"/><polygon points="932,172 913,179 913,192 932,185" fill="#14b8a6"/><polygon points="913,165 932,172 913,179 894,172" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:2.80s"><polygon points="978,172 997,179 997,192 978,185" fill="#0f766e"/><polygon points="1016,172 997,179 997,192 1016,185" fill="#14b8a6"/><polygon points="997,165 1016,172 997,179 978,172" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><g class="pod" style="animation-delay:1.40s"><polygon points="936,185 955,192 955,205 936,198" fill="#0f766e"/><polygon points="974,185 955,192 955,205 974,198" fill="#14b8a6"/><polygon points="955,178 974,185 955,192 936,185" fill="#5eead4" stroke="#ccfbf1" stroke-opacity="0.7" stroke-width="1.5"/></g><line class="flow" x1="790" y1="78" x2="790" y2="158" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><line class="flow" x1="955" y1="128" x2="955" y2="208" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><line class="flow" x1="1120" y1="78" x2="1120" y2="158" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-opacity=".7"/><polygon points="955,28 1103,64 955,100 807,64" fill="#818cf8" fill-opacity=".10" stroke="#a78bfa" stroke-width="1.5"/><line class="flow slow" x1="879" y1="54" x2="955" y2="44" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="879" y1="54" x2="955" y2="64" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="879" y1="54" x2="955" y2="84" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="879" y1="74" x2="955" y2="44" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="879" y1="74" x2="955" y2="64" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="879" y1="74" x2="955" y2="84" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="44" x2="1031" y2="54" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="44" x2="1031" y2="74" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="64" x2="1031" y2="54" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="64" x2="1031" y2="74" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="84" x2="1031" y2="54" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><line class="flow slow" x1="955" y1="84" x2="1031" y2="74" stroke="#a78bfa" stroke-opacity=".55" stroke-width="1.3"/><circle class="pod" style="animation-delay:0.0s" cx="879" cy="54" r="6" fill="#c4b5fd"/><circle cx="879" cy="54" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:0.3s" cx="879" cy="74" r="6" fill="#c4b5fd"/><circle cx="879" cy="74" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:0.6s" cx="955" cy="44" r="6" fill="#c4b5fd"/><circle cx="955" cy="44" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:0.9s" cx="955" cy="64" r="6" fill="#c4b5fd"/><circle cx="955" cy="64" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:1.2s" cx="955" cy="84" r="6" fill="#c4b5fd"/><circle cx="955" cy="84" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:1.5s" cx="1031" cy="54" r="6" fill="#c4b5fd"/><circle cx="1031" cy="54" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/><circle class="pod" style="animation-delay:1.8s" cx="1031" cy="74" r="6" fill="#c4b5fd"/><circle cx="1031" cy="74" r="10" fill="none" stroke="#a78bfa" stroke-opacity=".35"/>
   </g>
-  <g fill="#2dd4bf">
-    <circle cx="985" cy="88" r="5"/>
-    <circle cx="1077" cy="140" r="4" fill="#818cf8"/>
-    <circle cx="940" cy="232" r="4" fill="#fbbf24"/>
-    <circle cx="893" cy="140" r="3.5" fill="#818cf8"/>
-  </g>
-  <!-- dot grid -->
-  <g fill="#ffffff" fill-opacity="0.12">
-    <circle cx="640" cy="36" r="2"/><circle cx="670" cy="36" r="2"/><circle cx="700" cy="36" r="2"/><circle cx="730" cy="36" r="2"/>
-    <circle cx="640" cy="66" r="2"/><circle cx="670" cy="66" r="2"/><circle cx="700" cy="66" r="2"/><circle cx="730" cy="66" r="2"/>
-    <circle cx="640" cy="264" r="2"/><circle cx="670" cy="264" r="2"/><circle cx="700" cy="264" r="2"/><circle cx="730" cy="264" r="2"/>
-  </g>
-
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-    <text x="70" y="108" font-size="26" fill="#2dd4bf" font-weight="600" letter-spacing="3">HELLO, I'M</text>
-    <text x="68" y="182" font-size="80" fill="#ffffff" font-weight="800" letter-spacing="-1">Reeve Lobo</text>
-    <rect x="70" y="198" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="70" y="240" font-size="25" fill="#c7d2fe" font-weight="500">DevSecOps  ·  Kubernetes  ·  Azure  ·  AI Infrastructure</text>
-    <text x="70" y="272" font-size="18" fill="#94a3b8">Bangalore, India  ·  5 years of experience</text>
+    <text x="70" y="86" font-size="22" fill="#2dd4bf" font-weight="700" letter-spacing="5">HELLO, I'M</text>
+    <text x="66" y="165" font-size="82" fill="#ffffff" font-weight="800" letter-spacing="-2">Reeve Lobo</text>
+    <rect x="70" y="184" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="70" y="229" font-size="24" fill="#dbe3ff" font-weight="500">DevSecOps  ·  Kubernetes  ·  Azure  ·  AI Infrastructure</text>
+    <text x="70" y="264" font-size="17" fill="#94a3b8">Bangalore, India  ·  5 years of experience</text>
   </g>
 </svg>
