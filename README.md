@@ -151,7 +151,7 @@ CIS benchmark controls are written as class-based PowerShell DSC, then delivered
 </p>
 
 ### 7. Tag-Driven Monitoring for Hybrid Compute
-Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: 75% less manual configuration time.**
+Monitoring insights and alert rules for Azure Local clusters are created automatically from resource tags across subscriptions. Alerts open and close incidents on their own. **Result: setup cut from 4 hours per server to 5 minutes.**
 
 <p>
   <img align="right" src="assets/tech/automation-runbooks.svg" alt="Automation Runbooks">
@@ -222,13 +222,21 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
 
 ## 💼 Experience
 
-**5 years in enterprise cloud and automation**
+### DevSecOps Lead · IBM
+*Nov 2025 – present*
 
-| Focus | What I did |
-|---|---|
-| **Platform engineering** | Built a self-service internal developer platform (60% faster provisioning), a closed-loop compliance and remediation pipeline against CIS benchmarks, and tag-driven monitoring for hybrid compute (75% less manual configuration). |
-| **ServiceNow development** | Where I started: workflow and ITSM automation, which still shapes how I connect platforms to incident and change management. |
-| **Building now** | Vaitor, an AI-native collaboration platform, with a Kubernetes and Claude certification path alongside. |
+Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
+
+- **Faster delivery:** cut a pipeline from **2 hours to 21 minutes** and optimised Azure DevOps pipelines with sharding and multithreading.
+- **Safer releases:** built database test and deployment automation from scratch, added SonarQube and Checkmarx checks, and automated release notes.
+- **Leadership:** standardised ways of working, supports Azure production incidents, keeps stakeholders aligned and helps run stand-ups.
+
+### DevOps and Automation Developer · Kyndryl, Client Innovation
+*2021 – 2025*
+
+- **Azure Local operations:** built Terraform modules, GitHub Actions and Python/PowerShell automation for tag-triggered onboarding, offboarding, monitoring, patching and backup. Setup went from **4 hours per server to 5 minutes**, and the client still uses it.
+- **Compliance as code:** turned CIS benchmarks into PowerShell class-based DSC packages, applied through Azure Guest Configuration and Azure Policy to audit and remediate Linux and Windows Server VMs.
+- **ServiceNow platform:** built a client service portal with custom widgets, a service catalog, business-rule automation and VMware integration.
 
 <!--
 ## 🎓 Education
