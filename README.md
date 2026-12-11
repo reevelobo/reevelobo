@@ -49,15 +49,7 @@ Owns release management, ways of working, Git repositories, CI/CD pipelines and 
 
 ## 🛠️ Tech stack
 
-<p align="center">
-  <b>Primary</b><br>
-  <img src="https://skillicons.dev/icons?i=azure,kubernetes,terraform,docker,ansible,go,powershell,githubactions,bash&perline=9" alt="Primary: Azure, Kubernetes, Terraform, Docker, Ansible, Go, PowerShell, GitHub Actions, Bash">
-</p>
-
-<p align="center">
-  <b>Secondary</b><br>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,rust&perline=7" alt="Secondary: C#, .NET, TypeScript, React, GraphQL, Python, Rust">
-</p>
+<img src="assets/tech-stack.svg" alt="Primary: Azure, Kubernetes, Terraform, Docker, Ansible, Go, Python, PowerShell, Bash, GitHub Actions. Learning: Rust, Backstage." width="100%">
 
 | Area | Tools |
 |---|---|
@@ -69,7 +61,7 @@ Owns release management, ways of working, Git repositories, CI/CD pipelines and 
 | Governance and compliance | Azure Policy, CIS benchmarks, audit and remediation pipelines |
 | Observability | Azure Monitor, tag-driven alerting |
 | ITSM and workflow | ServiceNow (developer background): service catalog, incident and change management integrations |
-| Languages | Go, PowerShell, Bash, HCL, C#, TypeScript, JavaScript, Python, Rust |
+| Languages | Go, PowerShell, Bash, HCL, C#, TypeScript, JavaScript, Python |
 | Application development | .NET, React, GraphQL (HotChocolate), SignalR |
 | AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
 
