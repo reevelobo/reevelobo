@@ -1,47 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="t d">
-  <title id="t">Career direction</title>
-  <desc id="d">From ServiceNow developer, to infrastructure and DevOps engineer today, towards AI platform engineer: model training and inference with Kubernetes and Go.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-labelledby="t d">
+  <title id="t">Career journey</title>
+  <desc id="d">ServiceNow developer, then DevOps and automation developer, now infrastructure and DevSecOps lead engineer, next AI platform engineer working on model training and inference.</desc>
   <style>
-    @keyframes pulse { 0%,100% { opacity: .9 } 50% { opacity: .35 } }
-    .now { animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 3 11; animation: flow 1.4s linear infinite; }
+    .halo { animation: halo 2.4s ease-in-out infinite; }
+    @keyframes flow { to { stroke-dashoffset: -14 } }
+    @keyframes halo { 0%,100% { opacity: .45 } 50% { opacity: .1 } }
+    @media (prefers-reduced-motion: reduce) { .flow, .halo { animation: none } }
   </style>
   <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#818cf8"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#151a38"/>
     </linearGradient>
-    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
-      <path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/>
-    </marker>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="134" y1="0" x2="866" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".33" stop-color="#2dd4bf"/><stop offset=".66" stop-color="#34d399"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
   </defs>
-  <rect width="1000" height="260" rx="16" fill="#0f172a"/>
+  <rect width="1000" height="320" rx="18" fill="url(#bg)"/>
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" text-anchor="middle">
-    <!-- stage 1 -->
-    <rect x="24" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#475569" stroke-width="1.5"/>
-    <text x="159" y="38" font-size="12" fill="#64748b" letter-spacing="2">WHERE I STARTED</text>
-    <text x="159" y="96" font-size="21" font-weight="700" fill="#e2e8f0">ServiceNow developer</text>
-    <text x="159" y="130" font-size="14" fill="#94a3b8">Workflow and ITSM automation,</text>
-    <text x="159" y="152" font-size="14" fill="#94a3b8">catalogs, incident and change</text>
-
-    <!-- stage 2 (now) -->
-    <rect class="now" x="364" y="46" width="278" height="178" rx="16" fill="none" stroke="#2dd4bf" stroke-width="3"/>
-    <rect x="368" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#2dd4bf" stroke-width="1.5"/>
-    <text x="503" y="38" font-size="12" fill="#2dd4bf" letter-spacing="2" font-weight="700">WHERE I AM</text>
-    <text x="503" y="96" font-size="16" font-weight="700" fill="#ffffff">Infrastructure &amp; DevOps Engineer</text>
-    <text x="503" y="130" font-size="14" fill="#cbd5e1">Self-service platforms,</text>
-    <text x="503" y="152" font-size="14" fill="#cbd5e1">compliance as code, Azure</text>
-    <text x="503" y="182" font-size="13" fill="#2dd4bf" font-weight="600">Kubernetes: CKAD → CKA → CKS</text>
-
-    <!-- stage 3 (goal) -->
-    <rect x="708" y="50" width="270" height="170" rx="14" fill="#111c33" stroke="#818cf8" stroke-width="1.5" stroke-dasharray="7 5"/>
-    <text x="843" y="38" font-size="12" fill="#818cf8" letter-spacing="2" font-weight="700">WHERE I'M HEADED</text>
-    <text x="843" y="96" font-size="21" font-weight="700" fill="#e2e8f0">AI Platform Engineer</text>
-    <text x="843" y="130" font-size="14" fill="#94a3b8">Infrastructure for model training</text>
-    <text x="843" y="152" font-size="14" fill="#94a3b8">and inference workloads</text>
-    <text x="843" y="182" font-size="13" fill="#a5b4fc" font-weight="600">Kubernetes · Go</text>
-
-    <g stroke="#94a3b8" stroke-width="2.5" fill="none" marker-end="url(#arr)">
-      <line x1="298" y1="135" x2="358" y2="135"/>
-      <line x1="646" y1="135" x2="702" y2="135"/>
-    </g>
+    <line x1="134" y1="64" x2="622" y2="64" stroke="url(#line)" stroke-width="3"/>
+    <line class="flow" x1="622" y1="64" x2="866" y2="64" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+    <text x="134" y="34" font-size="12" font-weight="700" letter-spacing="2" fill="#38bdf8">2021 · KYNDRYL</text>
+    <circle cx="134" cy="64" r="9" fill="#38bdf8" stroke="#38bdf8" stroke-width="3"/>
+    <path d="M125 94 L134 84 L143 94 Z" fill="#38bdf8"/>
+    <rect x="22" y="94" width="224" height="200" rx="14" fill="#111a33" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55"/>
+    <text x="134" y="132" font-size="17" font-weight="700" fill="#ffffff">ServiceNow</text>
+    <text x="134" y="155" font-size="17" font-weight="700" fill="#ffffff">Developer</text>
+    <line x1="110" y1="174" x2="158" y2="174" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+    <text x="134" y="204" font-size="13.5" fill="#b6c2d6">Service portals, catalogs</text>
+    <text x="134" y="224" font-size="13.5" fill="#b6c2d6">and ITSM automation</text>
+    <rect x="40" y="248" width="188" height="28" rx="14" fill="#38bdf8" fill-opacity=".14"/>
+    <text x="134" y="266" font-size="12" font-weight="600" fill="#38bdf8">ServiceNow · VMware</text>
+    <text x="378" y="34" font-size="12" font-weight="700" letter-spacing="2" fill="#2dd4bf">THEN · KYNDRYL</text>
+    <circle cx="378" cy="64" r="9" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="3"/>
+    <path d="M369 94 L378 84 L387 94 Z" fill="#2dd4bf"/>
+    <rect x="266" y="94" width="224" height="200" rx="14" fill="#111a33" stroke="#2dd4bf" stroke-width="1.2" stroke-opacity="0.55"/>
+    <text x="378" y="132" font-size="17" font-weight="700" fill="#ffffff">DevOps &amp; Automation</text>
+    <text x="378" y="155" font-size="17" font-weight="700" fill="#ffffff">Developer</text>
+    <line x1="354" y1="174" x2="402" y2="174" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round"/>
+    <text x="378" y="204" font-size="13.5" fill="#b6c2d6">Azure Local operations</text>
+    <text x="378" y="224" font-size="13.5" fill="#b6c2d6">and compliance as code</text>
+    <rect x="284" y="248" width="188" height="28" rx="14" fill="#2dd4bf" fill-opacity=".14"/>
+    <text x="378" y="266" font-size="12" font-weight="600" fill="#2dd4bf">Terraform · PowerShell</text>
+    <text x="622" y="34" font-size="12" font-weight="700" letter-spacing="2" fill="#34d399">NOW · IBM</text>
+    <circle class="halo" cx="622" cy="64" r="17" fill="#34d399"/>
+    <circle cx="622" cy="64" r="9" fill="#34d399" stroke="#34d399" stroke-width="3"/>
+    <path d="M613 94 L622 84 L631 94 Z" fill="#34d399"/>
+    <rect x="510" y="94" width="224" height="200" rx="14" fill="#122a2b" stroke="#34d399" stroke-width="2.5" stroke-opacity="1"/>
+    <text x="622" y="132" font-size="17" font-weight="700" fill="#ffffff">Infrastructure &amp;</text>
+    <text x="622" y="155" font-size="17" font-weight="700" fill="#ffffff">DevSecOps Lead Engineer</text>
+    <line x1="598" y1="174" x2="646" y2="174" stroke="#34d399" stroke-width="2" stroke-linecap="round"/>
+    <text x="622" y="204" font-size="13.5" fill="#b6c2d6">Releases, CI/CD pipelines</text>
+    <text x="622" y="224" font-size="13.5" fill="#b6c2d6">and production</text>
+    <rect x="528" y="248" width="188" height="28" rx="14" fill="#34d399" fill-opacity=".14"/>
+    <text x="622" y="266" font-size="12" font-weight="600" fill="#34d399">Azure DevOps · SonarQube</text>
+    <text x="866" y="34" font-size="12" font-weight="700" letter-spacing="2" fill="#a78bfa">NEXT</text>
+    <circle cx="866" cy="64" r="9" fill="#0f162c" stroke="#a78bfa" stroke-width="3"/>
+    <path d="M857 94 L866 84 L875 94 Z" fill="#a78bfa"/>
+    <rect x="754" y="94" width="224" height="200" rx="14" fill="#111a33" stroke="#a78bfa" stroke-width="1.2" stroke-opacity="1" stroke-dasharray="7 5"/>
+    <text x="866" y="132" font-size="17" font-weight="700" fill="#ffffff">AI Platform</text>
+    <text x="866" y="155" font-size="17" font-weight="700" fill="#ffffff">Engineer</text>
+    <line x1="842" y1="174" x2="890" y2="174" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+    <text x="866" y="204" font-size="13.5" fill="#b6c2d6">Model training and</text>
+    <text x="866" y="224" font-size="13.5" fill="#b6c2d6">inference infrastructure</text>
+    <rect x="772" y="248" width="188" height="28" rx="14" fill="#a78bfa" fill-opacity=".14"/>
+    <text x="866" y="266" font-size="12" font-weight="600" fill="#a78bfa">Kubernetes · Go</text>
   </g>
 </svg>

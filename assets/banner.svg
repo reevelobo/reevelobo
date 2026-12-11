@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
-  <title id="t">Reeve Lobo, Infrastructure and DevOps Engineer</title>
+  <title id="t">Reeve Lobo, Infrastructure and DevSecOps Lead Engineer</title>
   <desc id="d">Banner: Platform Engineering, Kubernetes, Azure, AI Infrastructure. Bangalore, India.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -42,7 +42,7 @@
     <text x="70" y="108" font-size="26" fill="#2dd4bf" font-weight="600" letter-spacing="3">HELLO, I'M</text>
     <text x="68" y="182" font-size="80" fill="#ffffff" font-weight="800" letter-spacing="-1">Reeve Lobo</text>
     <rect x="70" y="198" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="70" y="240" font-size="25" fill="#c7d2fe" font-weight="500">DevOps  ·  Kubernetes  ·  Azure  ·  AI Infrastructure</text>
+    <text x="70" y="240" font-size="25" fill="#c7d2fe" font-weight="500">DevSecOps  ·  Kubernetes  ·  Azure  ·  AI Infrastructure</text>
     <text x="70" y="272" font-size="18" fill="#94a3b8">Bangalore, India  ·  5 years of experience</text>
   </g>
 </svg>
