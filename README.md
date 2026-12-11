@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Reeve Lobo, DevSecOps Lead. DevSecOps, Kubernetes, Azure, AI Infrastructure." width="100%">
+  <img src="assets/banner-v2.svg" alt="Reeve Lobo, DevSecOps Lead. DevSecOps, Kubernetes, Azure, AI Infrastructure." width="100%">
 </p>
 
 <p align="center">
