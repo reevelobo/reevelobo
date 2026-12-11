@@ -33,6 +33,50 @@
 - **Fast, disciplined learning:** takes on unfamiliar technology with consistency and persistence, wherever the project needs it.
 - **Purpose beyond the task:** driven to build as an AI Platform Engineer, to help India grow and, in time, to make a difference more widely.
 
+## 💼 Experience
+
+### DevSecOps Lead · IBM
+*Nov 2025 – present*
+
+Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
+
+- **Faster delivery:** cut a pipeline from **2 hours to 21 minutes** and optimised Azure DevOps pipelines with sharding and multithreading.
+- **Safer releases:** built database test and deployment automation from scratch, added SonarQube and Checkmarx checks, and automated release notes.
+- **Leadership:** standardised ways of working, supports Azure production incidents, keeps stakeholders aligned and helps run stand-ups.
+
+### DevOps and Automation Developer · Kyndryl, Client Innovation
+*2021 – 2025*
+
+- **Azure Local operations:** built Terraform modules, GitHub Actions and Python/PowerShell automation for tag-triggered onboarding, offboarding, monitoring, patching and backup. Setup went from **4 hours per server to 5 minutes**, and the client still uses it.
+- **Compliance as code:** turned CIS benchmarks into PowerShell class-based DSC packages, applied through Azure Guest Configuration and Azure Policy to audit and remediate Linux and Windows Server VMs.
+- **ServiceNow platform:** built a client service portal with custom widgets, a service catalog, business-rule automation and VMware integration.
+
+## 🛠️ Tech stack
+
+<p align="center">
+  <b>Primary</b><br>
+  <img src="https://skillicons.dev/icons?i=azure,kubernetes,terraform,docker,ansible,go,powershell,githubactions,bash&perline=9" alt="Primary: Azure, Kubernetes, Terraform, Docker, Ansible, Go, PowerShell, GitHub Actions, Bash">
+</p>
+
+<p align="center">
+  <b>Secondary</b><br>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,rust&perline=7" alt="Secondary: C#, .NET, TypeScript, React, GraphQL, Python, Rust">
+</p>
+
+| Area | Tools |
+|---|---|
+| Platform engineering | Internal developer platforms, self-service provisioning, service scaffolding, golden paths |
+| Cloud | Azure (AKS, Azure Local, Functions, Logic Apps, Automation Runbooks, Azure SQL, Entra ID) |
+| Containers and Kubernetes | AKS, Docker, Helm; CKAD certified, working towards CKA and CKS |
+| Infrastructure as code | Terraform, Ansible, PowerShell DSC (class-based), Azure Guest Configuration |
+| CI/CD | GitHub Actions |
+| Governance and compliance | Azure Policy, CIS benchmarks, audit and remediation pipelines |
+| Observability | Azure Monitor, tag-driven alerting |
+| ITSM and workflow | ServiceNow (developer background): service catalog, incident and change management integrations |
+| Languages | Go, PowerShell, Bash, HCL, C#, TypeScript, JavaScript, Python, Rust |
+| Application development | .NET, React, GraphQL (HotChocolate), SignalR |
+| AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
+
 ## 🚀 Featured projects
 
 ### <img align="right" src="assets/tracker/study-widget.png" alt="Desktop widget showing the Kubestronaut Tracker day streak." width="220"> 1. Golden Kubestronaut Tracker: Study Planner for 17 Certifications
@@ -193,50 +237,6 @@ Monitoring insights and alert rules for Azure Local clusters are created automat
   <a href="https://www.credly.com/badges/4ab20843-93a3-4ce1-8317-da4e2e1301ce/linked_in_profile">Claude Architect, Foundations</a> ·
   <a href="https://www.credly.com/badges/a7b61627-9cf8-434f-92c6-73415d288b45/linked_in_profile">Claude Developer, Foundations</a></sub>
 </p>
-
-## 🛠️ Tech stack
-
-<p align="center">
-  <b>Primary</b><br>
-  <img src="https://skillicons.dev/icons?i=azure,kubernetes,terraform,docker,ansible,go,powershell,githubactions,bash&perline=9" alt="Primary: Azure, Kubernetes, Terraform, Docker, Ansible, Go, PowerShell, GitHub Actions, Bash">
-</p>
-
-<p align="center">
-  <b>Secondary</b><br>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,graphql,python,rust&perline=7" alt="Secondary: C#, .NET, TypeScript, React, GraphQL, Python, Rust">
-</p>
-
-| Area | Tools |
-|---|---|
-| Platform engineering | Internal developer platforms, self-service provisioning, service scaffolding, golden paths |
-| Cloud | Azure (AKS, Azure Local, Functions, Logic Apps, Automation Runbooks, Azure SQL, Entra ID) |
-| Containers and Kubernetes | AKS, Docker, Helm; CKAD certified, working towards CKA and CKS |
-| Infrastructure as code | Terraform, Ansible, PowerShell DSC (class-based), Azure Guest Configuration |
-| CI/CD | GitHub Actions |
-| Governance and compliance | Azure Policy, CIS benchmarks, audit and remediation pipelines |
-| Observability | Azure Monitor, tag-driven alerting |
-| ITSM and workflow | ServiceNow (developer background): service catalog, incident and change management integrations |
-| Languages | Go, PowerShell, Bash, HCL, C#, TypeScript, JavaScript, Python, Rust |
-| Application development | .NET, React, GraphQL (HotChocolate), SignalR |
-| AI | Claude, Anthropic C# SDK, AI gateway, prompt and memory design |
-
-## 💼 Experience
-
-### DevSecOps Lead · IBM
-*Nov 2025 – present*
-
-Owns release management, ways of working, Git repositories, CI/CD pipelines and production environments for a delivery project.
-
-- **Faster delivery:** cut a pipeline from **2 hours to 21 minutes** and optimised Azure DevOps pipelines with sharding and multithreading.
-- **Safer releases:** built database test and deployment automation from scratch, added SonarQube and Checkmarx checks, and automated release notes.
-- **Leadership:** standardised ways of working, supports Azure production incidents, keeps stakeholders aligned and helps run stand-ups.
-
-### DevOps and Automation Developer · Kyndryl, Client Innovation
-*2021 – 2025*
-
-- **Azure Local operations:** built Terraform modules, GitHub Actions and Python/PowerShell automation for tag-triggered onboarding, offboarding, monitoring, patching and backup. Setup went from **4 hours per server to 5 minutes**, and the client still uses it.
-- **Compliance as code:** turned CIS benchmarks into PowerShell class-based DSC packages, applied through Azure Guest Configuration and Azure Policy to audit and remediate Linux and Windows Server VMs.
-- **ServiceNow platform:** built a client service portal with custom widgets, a service catalog, business-rule automation and VMware integration.
 
 <!--
 ## 🎓 Education
